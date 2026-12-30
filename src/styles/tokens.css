@@ -1,0 +1,50 @@
+:root {
+  /* Official Assignment 3 Brand Palette (Harmonized with ZameenPay Logo) */
+  --zp-navy: #041C3E;
+  --zp-navy-900: #02142D;
+  --zp-navy-700: #0A2A57;
+  --zp-green: #0A8537;
+  --zp-green-hover: #086E2D;
+  --zp-green-soft: #E7F5EC;
+  --zp-royal-blue: #2368D4;
+  --zp-royal-blue-hover: #1B55B3;
+  --zp-royal-blue-soft: #EBF2FC;
+  --zp-mist: #F2F7F4;
+  --zp-white: #FFFFFF;
+  --zp-slate: #4A5B6C;
+
+  /* Semantic Status Colors */
+  --zp-amber: #F5A623;
+  --zp-amber-soft: #FEF5E6;
+  --zp-amber-text: #8F5B00;
+  --zp-red: #C0392B;
+  --zp-red-soft: #FBECEB;
+
+  /* Neutral Surfaces & Borders */
+  --zp-text-primary: #041C3E;
+  --zp-text-secondary: var(--zp-slate);
+  --zp-text-muted: #5F7082;
+  --zp-border: #DCE5E0;
+  --zp-border-strong: #CBD5E1;
+
+  /* Official Assignment 3 Typography */
+  --zp-font-heading: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --zp-font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --zp-font-urdu: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', serif;
+  --zp-font-mono: 'JetBrains Mono', Consolas, monospace;
+
+  /* Radii & Elevation */
+  --zp-radius-sm: 6px;
+  --zp-radius-md: 10px;
+  --zp-radius-lg: 14px;
+  --zp-radius-pill: 9999px;
+  --zp-shadow-sm: 0 1px 3px rgba(4, 28, 62, 0.06);
+  --zp-shadow-md: 0 6px 20px rgba(4, 28, 62, 0.08);
+
+  /* Touch & Layout Dimensions */
+  --zp-btn-min-height: 48px;
+  --zp-sidebar-width: 268px;
+  --zp-topbar-height: 68px;
+
+  /* Official Breakpoint Reference: 360px (base), 768px (tablet), 1024px (laptop), 1280px (desktop) */
+}
